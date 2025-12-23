@@ -1,0 +1,8 @@
+{
+  "name": "Smart Insurance OS",
+  "description": "AI-Powered enterprise digital health insurance platform featuring real-time biometric verification and smart medical auditing.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": "Create a futuristic digital health insurance system with AI verification"
+}
